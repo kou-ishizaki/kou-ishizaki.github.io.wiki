@@ -3,6 +3,15 @@ Welcome to the kou-ishizaki.github.io wiki!
 
 <サンプルコード>
 
+1 B=0
+2 X=0
+3 O=0
+10 T=RND(3)
+11 Y=0
+20 CLS
+21 ?T:LC 21,0:?"ストライク";x;"ボール";B
+30 LC 4,15:?"%"
+40 LC 5,Y:?"0"
 50 IF INKEY()=DOWN GOTO 90
 51 IF Y=19 AND T=0 LC0,0:?"ボール":B=B+1:?B:WAIT100:GOTO 10
 52 IF Y=19 AND T!=0 ?"ストライク":X=X+1:?X:WAIT50:IF X=3 END ELSE GOTO 10
