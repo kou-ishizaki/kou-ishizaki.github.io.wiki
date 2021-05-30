@@ -6,6 +6,7 @@ Welcome to the kou-ishizaki.github.io wiki!
 1 O=0
 2 X=0
 3 B=0
+4 IF O=3 END
 10 T=RND(3)
 11 Y=0
 20 CLS
